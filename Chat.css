@@ -1,0 +1,116 @@
+/* Chat Page Styles */
+.chat-page {
+  min-height: calc(100vh - 120px);
+  display: flex;
+  background: var(--bg-color);
+}
+
+/* Join Screen */
+.chat-join-wrapper {
+  flex: 1; display: flex; align-items: center; justify-content: center; padding: 2rem;
+}
+.chat-join-card {
+  background: white; border-radius: 20px; padding: 3rem 2.5rem;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.1); width: 100%; max-width: 440px;
+  text-align: center;
+}
+.chat-header-icon { font-size: 3rem; margin-bottom: 1rem; }
+.chat-join-card h2 { font-size: 1.6rem; font-weight: 800; margin-bottom: 0.5rem; }
+.chat-join-card p { color: var(--text-muted); margin-bottom: 2rem; }
+
+.join-form { text-align: left; }
+.join-form-group { margin-bottom: 1.25rem; }
+.join-form-group label { display: block; font-weight: 600; margin-bottom: 0.4rem; font-size: 0.9rem; }
+.join-form-group input {
+  width: 100%; padding: 0.75rem 1rem; border: 1.5px solid #e5e7eb;
+  border-radius: 10px; font-size: 1rem; outline: none; transition: border 0.2s;
+}
+.join-form-group input:focus { border-color: var(--primary); }
+.join-btn {
+  width: 100%; padding: 0.9rem; background: var(--primary); color: white;
+  border: none; border-radius: 10px; font-size: 1.05rem; font-weight: 700;
+  cursor: pointer; transition: background 0.2s; margin-top: 0.5rem;
+}
+.join-btn:hover { background: var(--primary-hover); }
+
+/* Chat Room */
+.chat-room {
+  flex: 1; display: flex; flex-direction: column; max-width: 800px;
+  margin: 2rem auto; width: 100%; border-radius: 20px;
+  background: white; box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  overflow: hidden; height: calc(100vh - 180px);
+}
+.chat-room-header {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--primary); color: white; padding: 1rem 1.5rem;
+}
+.chat-contact-banner,
+.chat-error-banner {
+  margin: 0 1.5rem 0.75rem;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.chat-contact-banner {
+  background: #eef6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+.chat-error-banner {
+  background: #fff1f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+.back-btn {
+  background: rgba(255,255,255,0.2); border: none; color: white;
+  padding: 0.4rem 0.9rem; border-radius: 8px; cursor: pointer;
+  font-weight: 600; transition: background 0.2s;
+}
+.back-btn:hover { background: rgba(255,255,255,0.35); }
+.chat-room-info { flex: 1; }
+.chat-room-info h3 { font-size: 1rem; font-weight: 700; margin: 0; }
+.chat-room-info p { font-size: 0.8rem; opacity: 0.8; margin: 0; }
+.online-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #4ade80; box-shadow: 0 0 6px #4ade80;
+}
+
+.messages-list {
+  flex: 1; overflow-y: auto; padding: 1.5rem; display: flex;
+  flex-direction: column; gap: 0.75rem;
+}
+.no-messages { text-align: center; color: var(--text-muted); padding: 3rem; }
+
+.message-bubble { display: flex; flex-direction: column; max-width: 70%; }
+.message-bubble.mine { align-self: flex-end; align-items: flex-end; }
+.message-bubble.theirs { align-self: flex-start; align-items: flex-start; }
+
+.bubble-text {
+  padding: 0.7rem 1.1rem; border-radius: 18px; font-size: 0.95rem; line-height: 1.5;
+}
+.mine .bubble-text {
+  background: var(--primary); color: white; border-bottom-right-radius: 4px;
+}
+.theirs .bubble-text {
+  background: #f1f5f9; color: var(--text-main); border-bottom-left-radius: 4px;
+}
+.bubble-time { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem; padding: 0 0.2rem; }
+
+.message-input-row {
+  display: flex; gap: 0.75rem; padding: 1rem 1.5rem;
+  border-top: 1px solid #e5e7eb; background: white;
+}
+.message-input {
+  flex: 1; padding: 0.75rem 1.1rem; border: 1.5px solid #e5e7eb;
+  border-radius: 50px; font-size: 1rem; outline: none; transition: border 0.2s;
+}
+.message-input:focus { border-color: var(--primary); }
+.send-btn {
+  width: 48px; height: 48px; border-radius: 50%; background: var(--primary);
+  color: white; border: none; font-size: 1.2rem; cursor: pointer;
+  transition: background 0.2s; display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.send-btn:hover:not(:disabled) { background: var(--primary-hover); }
+.send-btn:disabled { opacity: 0.5; cursor: not-allowed; }

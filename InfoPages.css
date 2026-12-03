@@ -1,0 +1,75 @@
+/* Hospitals & BloodBank shared styles */
+.page-hero {
+  background: linear-gradient(135deg, var(--primary) 0%, #7f1d1d 100%);
+  padding: 4rem 0 3rem;
+  color: white; text-align: center;
+}
+.page-hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 0.5rem; }
+.page-hero p { font-size: 1.1rem; opacity: 0.85; }
+
+.page-content { padding: 3rem 0; }
+
+.filter-row {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  background: white; border-radius: 14px; padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07); margin-bottom: 2rem;
+  align-items: flex-end;
+}
+.filter-row .form-group { flex: 1; min-width: 180px; }
+.filter-row label { display:block; margin-bottom:0.3rem; font-weight:600; font-size:0.9rem; color:var(--text-main); }
+.filter-row input, .filter-row select {
+  width:100%; padding:0.7rem 1rem; border:1.5px solid #e5e7eb;
+  border-radius:8px; font-size:1rem; outline:none;
+}
+.filter-row input:focus, .filter-row select:focus { border-color:var(--primary); }
+
+.cards-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.info-card {
+  background: white; border-radius: 14px; padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07); border: 1px solid #e5e7eb;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.info-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.info-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; }
+.info-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.25rem; }
+.info-card .card-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 20px;
+  font-size: 0.78rem; font-weight: 700; margin-bottom: 0.75rem;
+}
+.badge-green { background: #d1fae5; color: #065f46; }
+.badge-yellow { background: #fef3c7; color: #92400e; }
+.badge-red { background: #fee2e2; color: #991b1b; }
+
+/* Blood bank table */
+.stock-table { width:100%; border-collapse:collapse; border-radius:12px; overflow:hidden; }
+.stock-table th { background:var(--primary); color:white; padding:1rem; text-align:left; }
+.stock-table td { padding:1rem; border-bottom:1px solid #f1f5f9; }
+.stock-table tr:last-child td { border-bottom:none; }
+.stock-table tr:hover td { background:#fafafa; }
+
+.empty-state { text-align:center; padding:4rem; color:var(--text-muted); }
+.empty-state .emoji { font-size:3rem; }
+.empty-state p { margin-top:0.75rem; }
+
+.section-add-form {
+  background:white; border-radius:14px; padding:1.5rem;
+  box-shadow:0 4px 16px rgba(0,0,0,0.07); border:1px solid #e5e7eb; margin-bottom:2rem;
+}
+.section-add-form h2 { font-size:1.1rem; font-weight:700; margin-bottom:1rem; color:var(--primary); }
+.add-form-row { display:flex; gap:1rem; flex-wrap:wrap; align-items:flex-end; }
+.add-form-row .fg { flex:1; min-width:140px; }
+.add-form-row label { display:block; margin-bottom:0.3rem; font-weight:600; font-size:0.85rem; }
+.add-form-row input, .add-form-row select {
+  width:100%; padding:0.6rem 0.9rem; border:1.5px solid #e5e7eb;
+  border-radius:8px; font-size:0.95rem; outline:none;
+}
+.add-form-row input:focus, .add-form-row select:focus { border-color: var(--primary); }
+.btn-add {
+  padding:0.65rem 1.5rem; background:var(--primary); color:white; border:none;
+  border-radius:8px; font-weight:700; cursor:pointer; transition:background 0.2s;
+  white-space:nowrap;
+}
+.btn-add:hover { background:var(--primary-hover); }
